@@ -1,0 +1,56 @@
+/* beranda */
+.carousel-item img {
+    height: 80vh;
+}
+
+.carousel-caption .card {
+    background: rgba(255, 255, 255, 0.66);
+}
+
+.text-justify {
+    text-align: justify;
+}
+
+
+/* galeri*/
+.card-img-top {
+    height: 280px;
+    object-fit: cover;
+}
+
+.card {
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-img-top {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    object-position: top;
+}
+
+/* pemesanan-table */
+/* No.whatsaap */
+table th:nth-child(3),
+table td:nth-child(3) {
+    width: 180px;
+    max-width: 180px;
+}
+
+/* table-nama */
+table th:nth-child(2),
+table td:nth-child(2) {
+    width: 180px;
+    max-width: 180px;
+}
+
+/* table-catata */
+table th:nth-child(8),
+table td:nth-child(8) {
+    width: 180px;
+    max-width: 180px;
+}
